@@ -36,3 +36,38 @@
     transform: rotate(360deg);
   }
 }
+
+/* Kanban Board Styles */
+.kanban-board {
+  min-height: 500px;
+}
+
+.kanban-column {
+  flex-shrink: 0;
+}
+
+.candidate-card {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.candidate-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15) !important;
+}
+
+.candidate-card:active {
+  cursor: grabbing;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .kanban-board {
+    flex-direction: column;
+  }
+
+  .kanban-column {
+    min-width: 100% !important;
+    max-width: 100% !important;
+    margin-right: 0 !important;
+  }
+}
